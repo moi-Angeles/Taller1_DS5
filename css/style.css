@@ -1,0 +1,126 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6fb;
+    color: #222;
+}
+
+header {
+    background-color: #0b3c8a;
+    color: #fff;
+    padding: 1rem;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 1.6rem;
+}
+
+nav {
+    background-color: #082a5d;
+    padding: 0.5rem;
+    text-align: center;
+}
+
+nav a {
+    color: #e2e8ff;
+    text-decoration: none;
+    margin: 0 0.6rem;
+    font-size: 0.9rem;
+    font-weight: bold;
+    padding: 0.3rem 0.7rem;
+    border-radius: 999px;
+}
+
+nav a:hover {
+    background-color: #e2e8ff;
+    color: #082a5d;
+}
+
+main {
+    max-width: 900px;
+    margin: 1.5rem auto 2.5rem;
+    padding: 0 1rem;
+}
+
+section {
+    background-color: #fff;
+    padding: 1.5rem;
+    border-radius: 0.8rem;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+}
+
+section h2 {
+    margin-bottom: 0.8rem;
+    color: #0b3c8a;
+}
+
+section p {
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+}
+
+label {
+    display: block;
+    margin-top: 0.6rem;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+input {
+    width: 100%;
+    padding: 0.45rem 0.6rem;
+    margin-top: 0.25rem;
+    border-radius: 0.4rem;
+    border: 1px solid #cbd5f5;
+    font-size: 0.9rem;
+}
+
+input:focus {
+    outline: none;
+    border-color: #0b3c8a;
+    box-shadow: 0 0 0 1px #0b3c8a33;
+}
+
+button {
+    margin-top: 0.8rem;
+    background-color: #0b3c8a;
+    color: #fff;
+    border: none;
+    padding: 0.5rem 1.4rem;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+button:hover {
+    background-color: #082a5d;
+}
+
+.resultado {
+    margin-top: 0.9rem;
+    background-color: #eef2ff;
+    padding: 0.7rem 0.9rem;
+    border-radius: 0.6rem;
+    min-height: 1.2rem;
+    font-size: 0.95rem;
+}
+
+.resultado.error {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+footer {
+    background-color: #0b3c8a;
+    color: #e5edff;
+    text-align: center;
+    padding: 0.7rem;
+    font-size: 0.8rem;
+}

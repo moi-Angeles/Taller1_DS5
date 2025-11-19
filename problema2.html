@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Problema 2 - Categoría del empleado</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/p2.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Problema 2 - Categoría del empleado</h1>
+    </header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="problema1.html">Problema 1</a>
+    <a href="problema2.html">Problema 2</a>
+    <a href="problema3.html">Problema 3</a>
+    <a href="problema4.html">Problema 4</a>
+</nav>
+
+    <main>
+        <section>
+            <h2>Código de empleado</h2>
+            <p>Ingresa un código de <strong>3 dígitos</strong>. El sistema determinará la categoría según la cantidad de dígitos pares.</p>
+            <label for="codigo">Código (3 dígitos):</label>
+            <input type="text" id="codigo" maxlength="3">
+            <button onclick="clasificar()">Clasificar empleado</button>
+            <div id="resultado" class="resultado"></div>
+        </section>
+    </main>
+    <footer>
+        Taller N° 1 - Problema 2
+    </footer>
+</body>
+</html>
